@@ -63,7 +63,7 @@ export interface Task {
     author?: User;
     assignee?: User;
     comments?: Comment[];
-    attachment?: Attachment[]; 
+    attachments?: Attachment[]; 
 }
 
 
