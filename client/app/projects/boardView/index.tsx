@@ -170,10 +170,10 @@ const Task = ({ task }: TaskProps) => {
                 isDragging ? "opacity-50" : "opacity-100"
             }`}
         >
-            {task.attachment && task.attachment.length > 0 && (
+            {task.attachments && task.attachments.length > 0 && (
                 <Image
-                    src={`/$task.attachments[0].fileURL`}
-                    alt={task.attachment[0]}
+                    src={`/${task.attachments[0].fileURL}`}
+                    alt={task.attachments[0]}
                     width={400}
                     height={200}
                     className="h-auto w-full rounded-t-md"
