@@ -4,6 +4,7 @@ import React, { use, useState } from "react";
 import ProjectHeader from "@/app/projects/projectHeader";
 import BoardView from "../boardView";
 import ListView from "../listView";
+import Timeline from "../timelineView"
 
 type Props = {
     params: Promise<{ id: string }>;
@@ -28,6 +29,12 @@ const Project = ({ params }: Props) => {
                     id={id}
                     setIsModalNewTaskOpen={setIsModalNewTaskOpen}
               ></ListView>
+            )}
+            {activeTab === "Timeline" && (
+              <Timeline
+                    id={id}
+                    setIsModalNewTaskOpen={setIsModalNewTaskOpen}
+              ></Timeline>
             )}
         </div>
     );
