@@ -5,6 +5,7 @@ import ProjectHeader from "@/app/projects/projectHeader";
 import BoardView from "../boardView";
 import ListView from "../listView";
 import Timeline from "../timelineView"
+import TableView from "../tableView";
 
 type Props = {
     params: Promise<{ id: string }>;
@@ -36,6 +37,13 @@ const Project = ({ params }: Props) => {
                     setIsModalNewTaskOpen={setIsModalNewTaskOpen}
               ></Timeline>
             )}
+            {activeTab === "Table" && (
+              <TableView
+                    id={id}
+                    setIsModalNewTaskOpen={setIsModalNewTaskOpen}
+              ></TableView>
+            )}
+
         </div>
     );
 };
