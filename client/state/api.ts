@@ -19,7 +19,7 @@ export enum Status {
 
 export enum Priority {
     Urgent = "Urgent",
-    Hight = "High",
+    High = "High",
     Medium = "Medium",
     Low = "Low",
     Backlog = "Backlog"

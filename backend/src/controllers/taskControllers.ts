@@ -90,16 +90,3 @@ export const updateTaskStatus = async (req: Request, res: Response): Promise<voi
     }
 };
 
-// const lol = {
-//     "title": ,
-//     "description": ,
-//     "status": ,
-//     "priority": ,
-//     "tags": ,
-//     "startDate": ,
-//     "dueDate": ,
-//     "points": ,
-//     "projectId": ,
-//     "authorUserId": ,
-//     "assignedUserId": ,
-// };
