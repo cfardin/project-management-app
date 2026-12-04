@@ -4,7 +4,7 @@ import React, { use, useState } from "react";
 import ProjectHeader from "@/app/projects/projectHeader";
 import BoardView from "../boardView";
 import ListView from "../listView";
-import Timeline from "../timelineView"
+import Timeline from "../timelineView";
 import TableView from "../tableView";
 
 type Props = {
@@ -18,6 +18,11 @@ const Project = ({ params }: Props) => {
 
     return (
         <div>
+            {/* <ModalNewTask
+                isOpen={isModalNewTaskOpen}
+                onClose={() => setIsModalNewTaskOpen(false)}
+                id={id}
+            /> */}
             <ProjectHeader activeTab={activeTab} setActiveTab={setActiveTab} />
             {activeTab === "Board" && (
                 <BoardView
@@ -26,24 +31,23 @@ const Project = ({ params }: Props) => {
                 ></BoardView>
             )}
             {activeTab === "List" && (
-              <ListView
+                <ListView
                     id={id}
                     setIsModalNewTaskOpen={setIsModalNewTaskOpen}
-              ></ListView>
+                ></ListView>
             )}
             {activeTab === "Timeline" && (
-              <Timeline
+                <Timeline
                     id={id}
                     setIsModalNewTaskOpen={setIsModalNewTaskOpen}
-              ></Timeline>
+                ></Timeline>
             )}
             {activeTab === "Table" && (
-              <TableView
+                <TableView
                     id={id}
                     setIsModalNewTaskOpen={setIsModalNewTaskOpen}
-              ></TableView>
+                ></TableView>
             )}
-
         </div>
     );
 };
