@@ -36,3 +36,11 @@ body,
 .dark {
   color-scheme: dark;
 }
+
+
+.timeline {
+  color: #000;
+}
+.timeline text {
+  fill: #000;
+}
