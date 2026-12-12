@@ -84,3 +84,4 @@ const CreateBoardModal = ({ open, onClose }) => {
 };
 
 export default CreateBoardModal;
+

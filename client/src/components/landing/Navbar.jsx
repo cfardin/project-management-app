@@ -3,11 +3,6 @@ import { Link } from "react-router-dom";
 import { Zap } from "lucide-react";
 import Button from "../ui/Button";
 
-const navLinks = [
-  ["Features", "#features"],
-  ["How it works", "#how-it-works"],
-  ["AI", "#ai"],
-];
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -36,14 +31,10 @@ const Navbar = () => {
           <div className="brand-gradient flex h-9 w-9 items-center justify-center rounded-xl shadow-[var(--shadow-brand)]">
             <Zap className="h-4.5 w-4.5 fill-white text-white" />
           </div>
-          <span className="font-display text-lg font-bold tracking-tight">Flowboard</span>
+          <span className="font-display text-lg font-bold tracking-tight">MyProject</span>
         </Link>
         <nav className="hidden items-center gap-1 md:flex">
-          {navLinks.map(([label, href]) => (
-            <a key={href} href={href} className="rounded-full px-3.5 py-2 text-sm font-medium text-muted transition-colors hover:bg-surface-2 hover:text-ink">
-              {label}
-            </a>
-          ))}
+
         </nav>
         <div className="flex items-center gap-2">
           <Link to="/login">

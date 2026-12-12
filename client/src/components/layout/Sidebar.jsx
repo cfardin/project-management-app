@@ -58,8 +58,8 @@ const Sidebar = ({ collapsed, onToggle, onCreateBoard, onCommand }) => {
   return (
     <aside
       className={cn(
-        "fixed inset-y-3 left-3 z-40 hidden flex-col overflow-hidden rounded-3xl border border-line bg-surface/90 shadow-soft backdrop-blur-xl transition-[width] duration-300 ease-[var(--ease-spring)] md:flex",
-        collapsed ? "w-[72px]" : "w-[252px]"
+        "fixed inset-y-3 left-3 z-40 hidden flex-col overflow-hidden rounded-3xl border border-slate-200/70 bg-slate-50/90 shadow-soft backdrop-blur-xl transition-[width] duration-300 ease-[var(--ease-spring)] md:flex",
+    collapsed ? "w-18" : "w-63"
       )}
     >
       {/* Header */}
@@ -69,7 +69,7 @@ const Sidebar = ({ collapsed, onToggle, onCreateBoard, onCommand }) => {
         </div>
         {!collapsed && (
           <span className="flex-1 truncate font-display text-[17px] font-bold tracking-tight text-ink">
-            Flowboard
+            MyProject
           </span>
         )}
         {!collapsed && (

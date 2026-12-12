@@ -32,7 +32,7 @@ const Column = ({ column, tasks, index = 0, onTaskClick, onAddTask, onRename, on
   return (
     <div
       className={cn(
-        "flex h-full w-[330px] shrink-0 flex-col rounded-2xl p-2.5 transition-colors",
+        "flex h-full w-82.5 shrink-0 flex-col rounded-2xl p-2.5 transition-colors",
         isOver && "ring-2 ring-inset"
       )}
       style={{ backgroundColor: accent.soft, ...(isOver ? { "--tw-ring-color": accent.ring } : {}) }}
@@ -54,7 +54,7 @@ const Column = ({ column, tasks, index = 0, onTaskClick, onAddTask, onRename, on
             {column.title}
           </h3>
         )}
-        <span className="rounded-full bg-surface px-2 py-0.5 text-xs font-semibold tabular text-muted shadow-[var(--shadow-card)]">
+        <span className="rounded-full bg-orange-100  px-2 py-0.5 text-xs font-semibold tabular text-muted shadow-[var(--shadow-card)]">
           {tasks.length}
         </span>
 
