@@ -7,7 +7,7 @@ CREATE TABLE IF NOT EXISTS users (
     email   TEXT NOT NULL UNIQUE,
     password_hash   TEXT NOT NULL,
     avatar_url  TEXT,
-    created_at  TIMESTAMPTZ NOT NULL DEFAULT now(),
+    created_at  TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 
 CREATE TABLE IF NOT EXISTS boards (
